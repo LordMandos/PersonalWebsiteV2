@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pics — Emiliano Diosdado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="css/styles.css">
+<script>
+  (function(){
+    var saved = localStorage.getItem('ed-theme');
+    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark':'light'));
+  })();
+</script>
+<style>
+  .pic-single {
+    max-width: 480px;
+    margin: 32px auto 0;
+  }
+  .pic-slot {
+    position: relative;
+    aspect-ratio: 4/5;
+    overflow: hidden;
+    cursor: pointer;
+    background: var(--bg-alt);
+    border: 1px solid var(--border);
+  }
+  .pic-slot img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: opacity 0.2s ease;
+  }
+  .pic-slot::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0);
+    transition: background 0.15s ease;
+  }
+  .pic-slot:hover::after { background: rgba(0,0,0,0.06); }
+  [data-theme="dark"] .pic-slot:hover::after { background: rgba(255,255,255,0.08); }
+  .pics-hint {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 14px;
+    text-align: center;
+  }
+  .pics-count {
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 6px;
+  }
+</style>
+</head>
+<body>
+
+<header class="wrap site-nav">
+  <div class="brand">
+    <svg class="coin" viewBox="0 0 100 100" style="color: var(--text)">
+      <g class="coin-ring">
+        <circle cx="50" cy="50" r="48" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="1.5 3" opacity="0.6"/>
+        <g fill="currentColor">
+          <g transform="translate(24,71) rotate(-70)"><ellipse rx="4.4" ry="1.9"/></g>
+          <g transform="translate(17,62) rotate(-52)"><ellipse rx="4.6" ry="1.9"/></g>
+          <g transform="translate(12,51) rotate(-30)"><ellipse rx="4.8" ry="2"/></g>
+          <g transform="translate(11,41) rotate(-6)"><ellipse rx="5" ry="2"/></g>
+          <g transform="translate(13,30) rotate(18)"><ellipse rx="4.8" ry="2"/></g>
+          <g transform="translate(19,22) rotate(42)"><ellipse rx="4.6" ry="1.9"/></g>
+          <g transform="translate(27,17) rotate(62)"><ellipse rx="4.2" ry="1.8"/></g>
+          <g transform="translate(76,71) rotate(70)"><ellipse rx="4.4" ry="1.9"/></g>
+          <g transform="translate(83,62) rotate(52)"><ellipse rx="4.6" ry="1.9"/></g>
+          <g transform="translate(88,51) rotate(30)"><ellipse rx="4.8" ry="2"/></g>
+          <g transform="translate(89,41) rotate(6)"><ellipse rx="5" ry="2"/></g>
+          <g transform="translate(87,30) rotate(-18)"><ellipse rx="4.8" ry="2"/></g>
+          <g transform="translate(81,22) rotate(-42)"><ellipse rx="4.6" ry="1.9"/></g>
+          <g transform="translate(73,17) rotate(-62)"><ellipse rx="4.2" ry="1.8"/></g>
+        </g>
+      </g>
+      <text x="50" y="53" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="26" fill="currentColor">ED</text>
+      <text x="50" y="70" text-anchor="middle" font-family="Inter, sans-serif" font-size="6" letter-spacing="2" fill="currentColor">MMXXVI</text>
+    </svg>
+    <span class="places-lived"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Jalisco, Mexico &middot; Stockholm, Sweden &middot; Michigan &amp; New York, United States</span>
+  </div>
+  <nav class="nav-links">
+    <a href="index.html">home</a>
+    <a href="timeline.html">timeline</a>
+    <a href="blog.html">blog</a>
+    <a href="books.html">books</a>
+    <a href="pics.html" aria-current="page">pics</a>
+    <a href="contact.html">contact</a>
+    <span class="nav-divider"></span>
+    <button class="theme-toggle" aria-label="Toggle dark mode">
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="page-shell" style="padding-bottom: 64px;">
+    <div class="eyebrow">pics</div>
+    <h1>click</h1>
+
+    <div class="pic-single">
+      <div class="pic-slot" id="pic-slot">
+        <img id="pic-img" src="" alt="A picture Emiliano likes">
+      </div>
+      <p class="pics-count" id="pics-count"></p>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">emiliano diosdado — updated 2026</div>
+</footer>
+
+<script src="js/theme.js"></script>
+<script>
+  // Add your own images to this list as you go — just image paths/URLs.
+  var IMAGES = [
+    'img/pics/adam_smith.png',
+    'img/pics/gladiator.png',
+    'img/pics/graph.png',
+    'img/pics/jade_throne.jpg',
+    'img/pics/rounders.png',
+    'img/pics/wanderer.png',
+    'img/pics/high_risk_pus.jpg'
+  ];
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var slot = document.getElementById('pic-slot');
+    var img = document.getElementById('pic-img');
+    var countLabel = document.getElementById('pics-count');
+    var index = 0;
+
+    function show(i) {
+      img.style.opacity = 0;
+      setTimeout(function () {
+        img.src = IMAGES[i];
+        img.style.opacity = 1;
+        countLabel.textContent = (i + 1) + ' / ' + IMAGES.length;
+      }, 150);
+    }
+
+    show(index);
+    slot.addEventListener('click', function () {
+      index = (index + 1) % IMAGES.length;
+      show(index);
+    });
+  });
+</script>
+</body>
+</html>
