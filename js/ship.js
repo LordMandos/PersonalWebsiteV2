@@ -42,48 +42,48 @@
     14: {
       desc: '',
       projects: [
-        { title: 'Sneaker reselling', desc: "My first venture, and my first big win was getting a hold of the Travis Scott Jordan 1s when they dropped.", tags: ['Resale'] }
+        { title: 'Sneaker reselling', desc: "My first venture was sourcing and reselling limited release sneakers. My first big win was getting a hold of the Travis Scott Jordan 1s when they dropped. This experience introduced me to pricing, demand, online markets, and risk.", tags: ['Resale'] }
       ]
     },
     15: {
       desc: '',
       projects: [
-        { title: 'Into crypto', desc: 'Got into crypto blindly, purchasing Chainlink and Ethereum using sneaker earnings. You can check the charts for the rest of the story.', tags: ['Crypto'] }
+        { title: 'Into crypto', desc: 'Got into crypto, intruiged by the concept of decentralization and its increasing popularity in online markets, purchasing Chainlink and Ethereum using sneaker earnings.', tags: ['Crypto'] }
       ]
     },
     16: {
       desc: '',
       projects: [
-        { title: 'Trading Server', desc: 'Founded a discord server where I connected 2 friends who developed an NFT trading bot. Together we found arbitrage opportunities between Blur and OpenSea and generated a <a href="https://lordmandos.github.io/Personal-Website/assets/blur.png" target="_blank" rel="noopener">significant</a> amount in profits.', tags: ['Discord', 'NFT', 'Trading'] }
+        { title: 'Trading Server', desc: 'Founded a community focused on digitial-assets. This Discord server connected some of my friends building an NFT trading bot, together we found arbitrage opportunities between Blur and OpenSea.', tags: ['Discord', 'NFT', 'Trading'] }
       ]
     },
     17: {
       desc: '',
       projects: [
-        { title: 'IB Program', desc: 'Higher levels in Physics, Business Management, and Philosophy at SSHL.', tags: ['SSHL', 'IB'] },
-        { title: 'Channel Acquisition & Resale', desc: "Acquired the well-established 500k subscriber @CinemaClipsAi YouTube channel and successfully resold it at a 66.67% profit margin, evaluating potential, negotiating, enhancing value, and marketing to buyers.", tags: ['YouTube', 'Resale'] }
+        { title: 'IB Program', desc: 'Higher levels in Physics, Business Management, and Philosophy at SSHL in Sweden.', tags: ['SSHL', 'IB'] },
+        { title: 'Channel Acquisition & Resale', desc: "Acquired, developed, and resold the 500,000-subscriber CinemaClipsAi YouTube channel at a 66.67% profit margin, evaluating potential, negotiating, enhancing value, and marketing to buyers.", tags: ['YouTube', 'Resale'] }
       ]
     },
     18: {
       desc: '',
       projects: [
-        { title: 'Crypto Sentiment Bot', desc: 'Used GPT to build a crypto sentiment bot in JavaScript that scans and filters tweets from a curated list of 30 successful crypto traders, sorting the past 24 hours into bearish or bullish categories and identifying mentioned coins. Generated <a href="https://lordmandos.github.io/Personal-Website/assets/Demo2.jpg" target="_blank" rel="noopener">$500</a> profit so far (paper account).', tags: ['JavaScript', 'GPT'] },
-        { title: 'JesusAI + Meow Moments AI', desc: 'Started two YouTube channels, grew both past 1,000 subscribers within three weeks. JesusAI went on to reach 10,000 subscribers within the month.', tags: ['YouTube', 'Content'] },
+        { title: 'Crypto Sentiment Bot', desc: 'Built a GPT-powered crypto sentiment bot in JavaScript scanning tweets from 30 successful traders and summarizing the daily sentiment.', tags: ['JavaScript', 'GPT'] },
+        { title: 'YouTube Automation', desc: 'Launched two short-form YouTube channels, growing one to 10,000 subscribers within its first month.', tags: ['YouTube', 'Content'] },
         { title: 'IB Graduate → MSU', desc: 'Graduated IB and enrolled at Michigan State University as a materials engineer.', tags: ['MSU', 'Materials Engineering'] }
       ]
     },
     19: {
       desc: '',
       projects: [
-        { title: 'TikTok Shop Owner', desc: 'Created a t-shirt brand and started a TikTok shop with my roommate at university. Within the first 2 months the shop did 13 thousand in revenue and gained over 2 million views on TikTok.', tags: ['TikTok Shop', 'E-commerce'] },
-        { title: 'Perplexity Partnership', desc: 'Partnered with Perplexity as the on-campus ambassador for MSU, hosting events showcasing their Comet browser product.', tags: ['Perplexity'] }
+        { title: 'TikTok Shop Owner', desc: 'Co-founded a t-shirt brand and started a TikTok shop with a roommate at university. Within the first six weeks the shop did $11,000 in revenue and gained over 2 million views on TikTok. ', tags: ['TikTok Shop', 'E-commerce'] },
+        { title: 'Perplexity Ambassador', desc: 'Represented Perplexity as the on-campus ambassador for MSU, hosting events showcasing their Comet browser product.', tags: ['Perplexity'] }
       ]
     },
     20: {
       desc: '',
       projects: [
-        { title: 'MSU → NYU Tandon', desc: 'Transferred to NYU Tandon as an applied physics major.', tags: ['NYU Tandon', 'Applied Physics'] },
-        { title: 'T4P', desc: 'Group that makes tools to profit off prediction markets and the <a href="blog.html">degen trade</a>.', tags: ['Polymarket', 'Prediction Markets'], link: '#', linkLabel: 'Website coming soon' },
+        { title: 'MSU → NYU Tandon', desc: 'Transferred to NYU Tandon as an Applied Physics major.', tags: ['NYU Tandon', 'Applied Physics'] },
+        { title: 'T4P', desc: 'Co-building T4P, an initiative focused on building tools for prediction markets and the <a href="blog.html">acceleration trade</a>.', tags: ['Polymarket', 'Prediction Markets'], link: '#', linkLabel: 'Website coming soon' },
         { title: 'Polymarket Partnership', desc: 'Partnered with Polymarket as an affiliate, helping onboard users.', tags: ['Polymarket'] }
       ]
     },
