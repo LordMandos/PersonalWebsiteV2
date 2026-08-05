@@ -461,3 +461,50 @@ input[type="range"].ship-slider {
   color: var(--text-muted);
   letter-spacing: 0.05em;
 }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 640px) {
+  .wrap { padding: 0 20px; }
+
+  .site-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 20px 0;
+  }
+
+  .coin { width: 76px; height: 76px; }
+
+  .places-lived {
+    white-space: normal;
+    font-size: 11px;
+    line-height: 1.5;
+  }
+
+  .nav-links {
+    padding-top: 0;
+    flex-wrap: wrap;
+    row-gap: 10px;
+    column-gap: 18px;
+    font-size: 13px;
+  }
+
+  .hero { padding: 36px 0 24px; }
+
+  .socials { gap: 18px; margin-top: 24px; }
+
+  .ship-section { padding: 32px 0 0; }
+
+  .ship-labels { font-size: 10px; }
+
+  .ship-icon { width: 40px; height: 18px; top: -13px; }
+
+  .age-title { font-size: 30px; }
+
+  .project-grid { grid-template-columns: 1fr; gap: 24px; }
+
+  .top-books { grid-template-columns: 1fr 1fr; gap: 16px; }
+
+  .timeline-page-header h1,
+  .page-shell h1 { font-size: 32px; }
+}
