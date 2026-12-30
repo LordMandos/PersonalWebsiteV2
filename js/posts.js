@@ -7,8 +7,8 @@ var POSTS = [
     preview: ""
   },
   {
-    title: "Lets see what I come up with",
-    date: "",
-    preview: ""
+    title: "On weather markets",
+    date: "12/30/2026",
+    preview: "coming soon"
   }
 ];
