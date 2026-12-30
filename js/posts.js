@@ -2,9 +2,9 @@
 // date: any readable string. slug: used for future post-detail pages (optional for now).
 var POSTS = [
   {
-    title: "Lets see what I come up with",
-    date: "",
-    preview: ""
+    title: "On something else interesting",
+    date: "soon",
+    preview: "something"
   },
   {
     title: "On weather markets",
